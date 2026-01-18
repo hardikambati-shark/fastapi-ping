@@ -11,7 +11,7 @@ class Database:
     """Database connection pool manager."""
     
     def __init__(self):
-        self.pool: Optional[asyncpg.Pool] = Nonew
+        self.pool: Optional[asyncpg.Pool] = None
     
     async def connect(self):
         """Create database connection pool."""
